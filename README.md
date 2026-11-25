@@ -1,5 +1,8 @@
 # Megalodonte Video Editor
 
+> [!WARNING]
+> **Depreciação:** este projeto usa `megalodonte-jsonc-ui` via `megalodonte-script-app`; o renderizador está congelado e não recebe correções. Migre para o **modo native** (`megalodonte <app> --mode native`), compondo as telas com componentes Megalodonte em Java.
+
 Editor desktop para montar vídeos 16:9 a partir de um roteiro, imagens e áudio locais, com prévia e exportação em MP4. A tela é declarada em `src/main/resources/views/editor.view.jsonc`; o script `Editor.java` coordena as ações e `VideoProject.java` mantém o modelo e a persistência. Login e cadastro da base foram preservados como exemplos, mas não fazem parte do fluxo do editor.
 
 ## Executar
