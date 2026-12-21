@@ -36,7 +36,7 @@ class OpenAiGeneratedProjectUiTest {
                 assertEquals(expected.effects.size(),effects.itemCount());
                 if(!expected.effects.isEmpty()) {
                     session.states().set("efeitoSelecionado",0);session.invoke("selectEffect");root.applyCss();root.layout();
-                    var editorScroll=(megalodonte.components.v2.Scroll)session.component("editorScroll");editorScroll.scrollTo(640);root.layout();
+                    var editorScroll=(megalodonte.components.CustomScroll)session.component("editorScroll");editorScroll.scrollTo(640);root.layout();
                     var shot=root.snapshot(null,null);var png=new BufferedImage((int)shot.getWidth(),(int)shot.getHeight(),BufferedImage.TYPE_INT_ARGB);
                     for(int y=0;y<png.getHeight();y++)for(int x=0;x<png.getWidth();x++)png.setRGB(x,y,shot.getPixelReader().getArgb(x,y));
                     Files.createDirectories(Path.of("build/preview"));ImageIO.write(png,"png",Path.of("build/preview/live-effects.png").toFile());editorScroll.scrollTo(0);

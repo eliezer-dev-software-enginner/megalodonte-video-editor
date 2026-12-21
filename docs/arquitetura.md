@@ -59,7 +59,7 @@ A view recebeu controles de Play/Pausar, retorno ao início e contador. Um `Anim
 
 O projeto agora grava `aspectRatio: "16:9"`. Manifestos anteriores sem esse campo continuam abrindo como 16:9; proporções diferentes são rejeitadas. O quadro da prévia é centralizado e medido em 16:9 em qualquer tamanho de janela. Imagens de outras proporções são encaixadas com barras pretas, sem distorção.
 
-A timeline deixou de criar `ScrollPane`. Usa `megalodonte.components.v2.HorizontalScroll`, adicionado à biblioteca components como variante horizontal do scroll v2. O componente usa panes recortados, faixa arrastável, roda do mouse, gesto horizontal e teclas de seta/Home/End. Seleções durante a reprodução revelam a cena atual. Mudanças na lista recalculam a largura do conteúdo.
+A timeline deixou de criar `ScrollPane`. Usa `megalodonte.components.HorizontalScroll`, adicionado à biblioteca components como variante horizontal do scroll v2. O componente usa panes recortados, faixa arrastável, roda do mouse, gesto horizontal e teclas de seta/Home/End. Seleções durante a reprodução revelam a cena atual. Mudanças na lista recalculam a largura do conteúdo.
 
 O renderer JSONC recebeu `Scroll`, com exatamente um filho e width/height/fillWidth/fillHeight; ele usa o scroll vertical v2 existente. Os painéis central e direito são declarados com esse componente. O conteúdo do scroll vertical foi marcado como unmanaged para preservar as dimensões calculadas pelo viewport. `getContent`, `getScrollY` e `scrollTo` permitem acesso e navegação programática.
 
