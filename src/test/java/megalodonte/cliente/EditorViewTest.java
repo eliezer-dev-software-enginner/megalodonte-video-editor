@@ -175,7 +175,7 @@ class EditorViewTest {
                 ((Button)session.component("playButton").getJavaFxNode()).fire();
                 assertEquals("▶ Play",session.states().get("playLabel"));
                 assertEquals("0.0s / 10.0s",session.states().get("tempo"));
-                var editorScroll = (megalodonte.components.v2.Scroll)session.component("editorScroll");
+                var editorScroll = (megalodonte.components.CustomScroll)session.component("editorScroll");
                 ((Region)root).resize(1320,820); root.applyCss(); root.layout(); editorScroll.scrollTo(10000); root.layout();
                 var volumeBounds = root.sceneToLocal(session.component("musicVolume").getJavaFxNode().localToScene(session.component("musicVolume").getJavaFxNode().getBoundsInLocal()));
                 var viewportBounds = root.sceneToLocal(editorScroll.getJavaFxNode().localToScene(editorScroll.getJavaFxNode().getBoundsInLocal()));
