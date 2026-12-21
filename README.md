@@ -196,3 +196,34 @@ Para continuar um projeto com regras próprias, passe `--project projects/<pasta
 A faixa **TIMELINE · EFEITOS SONOROS** mostra cada arquivo na sua entrada em segundos, com duração e volume. **Adicionar som…** usa o seletor nativo e lembra a pasta de efeitos; na primeira importação parte da biblioteca configurada. Selecione um bloco, edite entrada, duração, volume, recorte inicial e fades e clique em **Aplicar efeito**. **Remover som** remove somente esse clipe. Salve o projeto para persistir as alterações.
 
 A prévia agenda os efeitos e seus fades; a exportação mistura os clipes com narração e música. Efeitos sobrepostos aparecem em linhas diferentes. A duração do vídeo continua sendo definida pelas imagens; sons são limitados ao fim do vídeo e do arquivo. As entradas são absolutas: depois de reorganizar ou alterar a duração das cenas, revise os tempos dos efeitos. Projetos antigos continuam compatíveis.
+
+## Aviso de Propriedade Intelectual e Restrições de Uso
+
+Este software é protegido por direitos de propriedade intelectual. Sua utilização
+não implica a transferência de quaisquer direitos sobre seu código-fonte,
+arquitetura, identidade visual, funcionalidades ou demais materiais que o compõem.
+
+Salvo mediante autorização expressa do autor ou nas hipóteses permitidas pela
+legislação aplicável, é estritamente proibido:
+
+- Realizar engenharia reversa, descompilação ou desmontagem do software;
+- Extrair, modificar ou reproduzir seu código-fonte indevidamente;
+- Replicar, copiar, clonar ou distribuir, total ou parcialmente, seus materiais proprietários;
+- Remover, alterar ou ocultar os créditos de autoria e avisos de propriedade intelectual;
+- Apropriar-se de seus materiais ou reivindicar indevidamente a autoria sobre eles.
+
+Qualquer reprodução ou utilização autorizada deverá preservar os devidos créditos
+ao autor original. A simples atribuição de autoria não substitui a necessidade
+de autorização prévia.
+
+O descumprimento destas disposições poderá resultar nas medidas legais cabíveis.
+
+### Autoria e Créditos
+
+**Autor e desenvolvedor:** Eliezer Assunção de Paulo
+
+**GitHub:** [eliezer-dev-software-enginner](https://github.com/eliezer-dev-software-enginner)
+
+---
+
+© 2026 Eliezer Assunção de Paulo. Todos os direitos reservados.
